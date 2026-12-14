@@ -70,14 +70,14 @@
         {
           "title": "Associate Professor",
           "subtitle": "Your College Name",
-          "period": "2019 - Present",
-          "description": "Teach Machine Learning and Data Structures; coordinate final-year projects."
+          "period": "2014 - Present",
+          "description": "Teach HR subjects and coordinate UG and PG projects."
         },
         {
           "title": "Assistant Professor",
           "subtitle": "Previous College",
           "period": "2013 - 2019",
-          "description": "Taught programming in C, Java and Python to first- and second-year students."
+          "description": "Taught All Management subjects to UG and PG students."
         }
       ]
     },
@@ -89,20 +89,20 @@
       "body": "",
       "items": [
         {
-          "title": "Ph.D. in Computer Science",
-          "subtitle": "University Name",
-          "period": "2018",
-          "description": "Thesis on adaptive learning systems."
+          "title": "Ph.D. in Commerce and Management",
+          "subtitle": "KBC, North Maharashtra University",
+          "period": "2013",
+          "description": "Thesis on Job satisfaction of Public and Private hospital Nurses: With Special References in Jalgaon District. Maharashtra"
         },
         {
           "title": "MBA",
-          "subtitle": "University Name",
+          "subtitle": "KBC, NMU. Jalgaon",
           "period": "",
           "description": ""
         },
         {
           "title": "MCM",
-          "subtitle": "University Name",
+          "subtitle": "KBC, NMU. Jalgaon",
           "period": "",
           "description": ""
         }
@@ -116,11 +116,11 @@
       "body": "",
       "items": [
         {
-          "title": "Machine Learning",
-          "description": "Supervised and unsupervised learning with weekly Python labs.",
+          "title": "Human Resource",
+          "description": "HR learning.",
           "link": "",
           "tags": [
-            "B.Tech",
+            "MBA",
             "Semester 6"
           ]
         },
