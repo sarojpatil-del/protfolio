@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Dr. Saroj Patil | Associate Professor",
+    "title": "Dr. Saroj Patil | Asst Professor",
     "description": "Teaching, research and publications of Dr. Saroj Patil.",
     "footer": "Built with Next.js"
   },
@@ -16,13 +16,13 @@
   },
   "profile": {
     "name": "Dr. Saroj Patil",
-    "role": "Associate Professor, Computer Science",
-    "institution": "Your College Name",
-    "tagline": "I teach data structures and machine learning, and I help students turn ideas into working projects.",
+    "role": "Asst Professor, MBA",
+    "institution": "G H Raisoni College of Engineering and Management. Jalgaon",
+    "tagline": "I teach All HR Subjects  and I help students turn ideas into working projects.",
     "photo": "",
     "email": "saroj.patil@example.edu",
     "phone": "9403932044",
-    "location": "Bengaluru, India",
+    "location": "Jalgaon, India",
     "ctaText": "Get in touch",
     "ctaLink": "#contact",
     "links": [
@@ -125,11 +125,11 @@
           ]
         },
         {
-          "title": "Data Structures",
-          "description": "Arrays to graphs, taught through visual problem solving.",
+          "title": "Management Information System",
+          "description": "taught through visual problem solving.",
           "link": "",
           "tags": [
-            "B.Tech",
+            "MBA",
             "Semester 3"
           ]
         },
@@ -172,7 +172,7 @@
       "body": "",
       "items": [
         {
-          "value": "12+",
+          "value": "15+",
           "label": "Years teaching"
         },
         {
@@ -199,3 +199,4 @@
     }
   ]
 }
+v
