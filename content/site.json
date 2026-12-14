@@ -67,8 +67,8 @@
       "items": [
         {
           "title": "Associate Professor",
-          "subtitle": "Your College Name",
-          "period": "2014 - Present",
+          "subtitle": "G H Raisoni College of Engineering and Management . Jalgaon",
+          "period": "2022 - Present",
           "description": "Teach HR subjects and coordinate UG and PG projects."
         },
         {
@@ -141,27 +141,7 @@
         }
       ]
     },
-    {
-      "id": "publications",
-      "type": "list",
-      "title": "Publications",
-      "visible": true,
-      "body": "",
-      "items": [
-        {
-          "title": "Personalised Feedback with Large Language Models in Programming Courses",
-          "subtitle": "International Conference on Computing Education",
-          "year": "2025",
-          "link": ""
-        },
-        {
-          "title": "Predicting Student Drop-out with Learning Analytics",
-          "subtitle": "Journal of Educational Technology",
-          "year": "2022",
-          "link": ""
-        }
-      ]
-    },
+   
     {
       "id": "highlights",
       "type": "stats",
